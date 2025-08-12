@@ -1,4 +1,4 @@
-programa {
+  programa {
   funcao inicio() {
     cadeia nome,idade,cidade
     escreva("Qual o seu nome? ")

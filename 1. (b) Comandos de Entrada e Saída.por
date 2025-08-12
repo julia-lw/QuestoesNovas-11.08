@@ -23,6 +23,6 @@ programa {
     se(numero3<menor){
       menor=numero3
     }
-    escreva("Resultados.\nA soma dos números é: ",soma,"\nO produto dos números é: ",produto,"\nO maior número digitado é: " ,maior,"\nO menor número digitado é: " ,menor,"\n")
+    escreva("Resultados:\nA soma dos números é: ",soma,"\nO produto dos números é: ",produto,"\nO maior número digitado é: " ,maior,"\nO menor número digitado é: " ,menor)
+    }
   }
-}

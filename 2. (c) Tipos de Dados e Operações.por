@@ -7,6 +7,6 @@ programa {
     escreva("Digite a cotação atual do dólar: ")
     leia(cotacaoDolar)
     dolares=reais/cotacaoDolar
-    escreva("\nO valor em dólares é U$",m.arredondar(dolares,2))
+    escreva("\nO valor em dólares é U$",m.arredondar(dolares,2),"💵")
   }
 }
